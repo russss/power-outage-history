@@ -1,60 +1,6 @@
 {
   "Faults": [
     {
-      "latitude": 51.38872139778353,
-      "primaryNrn": 2210,
-      "type": "LV",
-      "reference": "UQ6518",
-      "engineerOnSiteTime": "2026-12-20T08:30:00.000+0000",
-      "lvFeederNrn": 1,
-      "affectedCustomerCount": 11,
-      "networkId": "com.sse.ssepd.sepd",
-      "UUID": "db307f91-d774-4bda-8616-40854771e47d",
-      "txNrn": 100,
-      "longitude": -0.7622229097484978,
-      "resolved": false,
-      "loggedAt": "2026-12-20T06:06:00.000+0000",
-      "estimatedRestoration": "2026-12-20T21:00:00.000+0000",
-      "priorityCustomerCount": 13,
-      "message": "We're sorry about the power cut in the area. The power cut is affecting some properties in the area shown on the map, but not all. This is why you may notice some of your neighbours have power, but you don't. It is normal to see 1 in 3 homes affected. We are working with our engineers to fix the problem as quickly as possible, and well keep you updated here on PowerTrack.<br/><br/>Engineers have arrived in the area. They are working hard to fix the problem and will get your power back on as quickly as possible. At this stage, we're aiming to have your power back on by 21:00 20/12/2026. If this changes, we'll let you know.<br/><br/>The power cut has been caused by a fault on our underground network. Issues like this do happen, and our engineers are very experienced at fixing them. Often, power can be restored quickly with a simple reset or by replacing a fuse at a nearby substation. If the problem is more complicated, repairs may take a little longer but our teams will keep working until everything is safely back up and running. Well keep you updated along the way.<br/><br/>If you need more information, please send us a message on <a href=\"https://wa.me/447342028546/\">Whatsapp</a> or call us on 105 and quote reference 'UQ6518'",
-      "name": "RG12 Area",
-      "criticalCustomerCount": 1,
-      "affectedAreas": [
-        "RG12 7YX"
-      ],
-      "location": {
-        "coordinates": [
-          [
-            [
-              -0.76342930095604,
-              51.38951919721985
-            ],
-            [
-              -0.76076056080913,
-              51.38951919721985
-            ],
-            [
-              -0.76076056080913,
-              51.386042827902116
-            ],
-            [
-              -0.76342930095604,
-              51.386042827902116
-            ],
-            [
-              -0.76342930095604,
-              51.38951919721985
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "estimatedArrivalOnSiteTime": "2026-12-20T08:45:00.000+0000",
-      "jobStatusCode": "I",
-      "region": "com.opengrid.geo.world.europe.gb",
-      "hvFeederNrn": 6
-    },
-    {
       "latitude": 51.301486269040595,
       "primaryNrn": 1006,
       "type": "LV",
@@ -119,6 +65,17 @@
       "txNrn": 100,
       "longitude": -1.4632566997106136,
       "resolved": false,
+      "Messages": [
+        {
+          "py/object": "Message",
+          "senderName": "lee.ingram@sse.com",
+          "senderUserId": "432fe7c6-0beb-4301-9513-36fede0be97c",
+          "text": "Your power is back on. If you're still without power, please call us on 105.",
+          "UUID": "df137710-e1fc-4f48-a541-18be0e5061de",
+          "py/class": "http://opengrid.com/givr/1.0#//Message",
+          "sentDateTime": "2026-12-20T19:20:10.216+0000"
+        }
+      ],
       "loggedAt": "2026-12-20T16:00:00.000+0000",
       "estimatedRestoration": "2026-12-20T22:00:00.000+0000",
       "priorityCustomerCount": 36,
@@ -273,61 +230,6 @@
       "hvFeederNrn": 2
     },
     {
-      "latitude": 50.92430515024934,
-      "primaryNrn": 6411,
-      "type": "LV",
-      "reference": "UQ7141",
-      "lvFeederNrn": 2,
-      "affectedCustomerCount": 22,
-      "networkId": "com.sse.ssepd.sepd",
-      "UUID": "48778563-2a76-41c0-b78c-b6870dac851e",
-      "txNrn": 100,
-      "longitude": -1.4632566997106136,
-      "resolved": false,
-      "loggedAt": "2026-12-20T17:39:00.000+0000",
-      "estimatedRestoration": "2026-12-20T22:00:00.000+0000",
-      "priorityCustomerCount": 36,
-      "message": "We're sorry about the power cut in the area. The power cut is affecting some properties in the area shown on the map, but not all. This is why you may notice some of your neighbours have power, but you don't. It is normal to see 1 in 3 homes affected. We are working with our engineers to fix the problem as quickly as possible, and well keep you updated here on PowerTrack.<br/><br/>",
-      "name": "SO16 Area",
-      "criticalCustomerCount": 6,
-      "affectedAreas": [
-        "SO16 9JN",
-        "SO16 9LW",
-        "SO16 9LY",
-        "SO16 9LZ"
-      ],
-      "location": {
-        "coordinates": [
-          [
-            [
-              -1.464290376290236,
-              50.92630457984975
-            ],
-            [
-              -1.462090473622177,
-              50.92630457984975
-            ],
-            [
-              -1.462090473622177,
-              50.92262379999909
-            ],
-            [
-              -1.464290376290236,
-              50.92262379999909
-            ],
-            [
-              -1.464290376290236,
-              50.92630457984975
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "jobStatusCode": "IN",
-      "region": "com.opengrid.geo.world.europe.gb",
-      "hvFeederNrn": 6
-    },
-    {
       "latitude": 51.062497246594226,
       "primaryNrn": 6111,
       "type": "PSI",
@@ -436,6 +338,61 @@
       "jobStatusCode": "I",
       "region": "com.opengrid.geo.world.europe.gb",
       "hvFeederNrn": 1
+    },
+    {
+      "latitude": 51.10824556359592,
+      "primaryNrn": 1308,
+      "type": "LV",
+      "reference": "UQ7182",
+      "lvFeederNrn": 3,
+      "affectedCustomerCount": 21,
+      "networkId": "com.sse.ssepd.sepd",
+      "UUID": "cc14a293-7080-4c8f-930a-e1019db9d51f",
+      "txNrn": 130,
+      "longitude": -1.0485764884995004,
+      "resolved": false,
+      "loggedAt": "2026-12-20T19:20:00.000+0000",
+      "priorityCustomerCount": 23,
+      "message": "We're sorry about the power cut in the area. The power cut is affecting some properties in the area shown on the map, but not all. This is why you may notice some of your neighbours have power, but you don't. It is normal to see 1 in 3 homes affected. We are working with our engineers to fix the problem as quickly as possible, and well keep you updated here on PowerTrack.<br/><br/>We'll be sending our engineers to the area as soon as possible. When they're on their way, we'll let you know what time they'll be arriving. At this stage, we're aiming to have your power back on by.<br/><br/>The power cut has been caused by a fault on our underground network. Issues like this do happen, and our engineers are very experienced at fixing them. Often, power can be restored quickly with a simple reset or by replacing a fuse at a nearby substation. If the problem is more complicated, repairs may take a little longer but our teams will keep working until everything is safely back up and running. Well keep you updated along the way.<br/><br/>If you need more information, please send us a message on <a href=\"https://wa.me/447342028546/\">Whatsapp</a> or call us on 105 and quote reference 'UQ7182'",
+      "name": "GU34 Area",
+      "criticalCustomerCount": 1,
+      "affectedAreas": [
+        "GU34 5BA",
+        "GU34 5DH",
+        "GU34 5XA",
+        "GU34 5XB",
+        "GU34 5XD"
+      ],
+      "location": {
+        "coordinates": [
+          [
+            [
+              -1.050739608978496,
+              51.10975433569484
+            ],
+            [
+              -1.046349780368656,
+              51.10975433569484
+            ],
+            [
+              -1.046349780368656,
+              51.106469249584094
+            ],
+            [
+              -1.050739608978496,
+              51.106469249584094
+            ],
+            [
+              -1.050739608978496,
+              51.10975433569484
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "jobStatusCode": "R",
+      "region": "com.opengrid.geo.world.europe.gb",
+      "hvFeederNrn": 9
     },
     {
       "latitude": 55.92383971458097,

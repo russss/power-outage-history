@@ -339,6 +339,7 @@
       "primaryNrn": 6714,
       "type": "LV",
       "reference": "UQ7534",
+      "engineerOnSiteTime": "2026-12-21T06:10:00.000+0000",
       "lvFeederNrn": 5,
       "affectedCustomerCount": 20,
       "networkId": "com.sse.ssepd.sepd",
@@ -346,10 +347,10 @@
       "txNrn": 100,
       "longitude": -1.7894081146137653,
       "resolved": false,
-      "loggedAt": "2026-12-21T05:01:00.000+0000",
-      "estimatedRestoration": "2026-12-21T10:00:00.000+0000",
+      "loggedAt": "2026-12-21T00:00:00.000+0000",
+      "estimatedRestoration": "2026-12-21T10:30:00.000+0000",
       "priorityCustomerCount": 19,
-      "message": "We're sorry about the power cut in the area. The power cut is affecting some properties in the area shown on the map, but not all. This is why you may notice some of your neighbours have power, but you don't. It is normal to see 1 in 3 homes affected. We are working with our engineers to fix the problem as quickly as possible, and well keep you updated here on PowerTrack.<br/><br/>Engineers are on the way and will arrive in the area at 06:05 21/12/2026. When they get there, they'll work hard to fix the problem as quickly as possible. We'll keep you updated with any new information. At this stage, we're aiming to have your power back on by 10:00 21/12/2026.<br/><br/>",
+      "message": "We're sorry about the power cut in the area. The power cut is affecting some properties in the area shown on the map, but not all. This is why you may notice some of your neighbours have power, but you don't. It is normal to see 1 in 3 homes affected. We are working with our engineers to fix the problem as quickly as possible, and well keep you updated here on PowerTrack.<br/><br/>Engineers have arrived in the area. They are working hard to fix the problem and will get your power back on as quickly as possible. At this stage, we're aiming to have your power back on by 10:30 21/12/2026. If this changes, we'll let you know.<br/><br/>",
       "name": "SP6 Area",
       "criticalCustomerCount": 1,
       "affectedAreas": [
@@ -389,6 +390,56 @@
       "jobStatusCode": "I",
       "region": "com.opengrid.geo.world.europe.gb",
       "hvFeederNrn": 2
+    },
+    {
+      "latitude": 51.431488088709614,
+      "primaryNrn": 3101,
+      "type": "PSI",
+      "reference": "257418",
+      "lvFeederNrn": 1,
+      "affectedCustomerCount": 6,
+      "networkId": "com.sse.ssepd.sepd",
+      "UUID": "348bd36d-38b6-4335-9b25-3ff90fe414da",
+      "txNrn": 820,
+      "longitude": -2.0040064346718327,
+      "resolved": false,
+      "loggedAt": "2026-12-21T07:00:00.000+0000",
+      "estimatedRestoration": "2026-12-21T17:30:00.000+0000",
+      "message": "Were carrying out essential work on our electricity network in your area today, and our engineers have temporarily turned the power off so this work can be done safely. This work helps make sure the electricity supply to your home or business remains safe and reliable. Depending on the area, this work could include repairs or upgrades to the network, tree cutting near overhead power lines, or connecting new customers to the electricity network.Power will be restored as quickly as possible, and well keep you updated here on Power Track. Your letter provides more details about the specific reason for todays planned power cut, but if you need to speak to us, please call us on <a href=\"tel:105\">105</a> or send us a message on <a href=\"http://m.me/ssencommunity/\">Facebook</a> or send us a message on <a href=\"https://wa.me/447342028546/\">Whatsapp</a> or with reference '257418'.<br/><br/>",
+      "name": "SN11 Area",
+      "affectedAreas": [
+        "SN11 0JF",
+        "SN11 8YH"
+      ],
+      "location": {
+        "coordinates": [
+          [
+            [
+              -2.00604878992662,
+              51.43479873770289
+            ],
+            [
+              -2.001093202807426,
+              51.43479873770289
+            ],
+            [
+              -2.001093202807426,
+              51.42653017327365
+            ],
+            [
+              -2.00604878992662,
+              51.42653017327365
+            ],
+            [
+              -2.00604878992662,
+              51.43479873770289
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "region": "com.opengrid.geo.world.europe.gb",
+      "hvFeederNrn": 1
     },
     {
       "latitude": 58.50044447203744,
@@ -440,56 +491,6 @@
       "jobStatusCode": "I",
       "region": "com.opengrid.geo.world.europe.gb",
       "hvFeederNrn": 2
-    },
-    {
-      "latitude": 57.5027494727881,
-      "primaryNrn": 964,
-      "type": "HV",
-      "reference": "UQ7426",
-      "lvFeederNrn": 0,
-      "affectedCustomerCount": 6,
-      "networkId": "com.sse.ssepd.shepd",
-      "UUID": "815a6fa7-4d19-4831-b435-e21d06a6928e",
-      "txNrn": 241,
-      "longitude": -2.447987161449436,
-      "resolved": false,
-      "loggedAt": "2026-12-20T23:00:00.000+0000",
-      "estimatedRestoration": "2026-12-21T07:30:00.000+0000",
-      "message": "We're sorry about the power cut in the area. The power cut is affecting 6 properties in the area shown on the map. We are working with our engineers to fix the problem as quickly as possible, and will keep you updated here on Power Track.<br/><br/>",
-      "name": "AB53 Area",
-      "affectedAreas": [
-        "AB53 8BU"
-      ],
-      "location": {
-        "coordinates": [
-          [
-            [
-              -2.460394179226157,
-              57.51574579806522
-            ],
-            [
-              -2.434434469877395,
-              57.51574579806522
-            ],
-            [
-              -2.434434469877395,
-              57.493433447736464
-            ],
-            [
-              -2.460394179226157,
-              57.493433447736464
-            ],
-            [
-              -2.460394179226157,
-              57.51574579806522
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "jobStatusCode": "IN",
-      "region": "com.opengrid.geo.world.europe.gb",
-      "hvFeederNrn": 8
     }
   ],
   "GlobalResilienceLinksEnabled": {

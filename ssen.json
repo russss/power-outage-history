@@ -1,5 +1,60 @@
 {
-  "Faults": [],
+  "Faults": [
+    {
+      "latitude": 50.86693512725638,
+      "primaryNrn": 5516,
+      "type": "LV",
+      "reference": "UR1864",
+      "lvFeederNrn": 2,
+      "affectedCustomerCount": 5,
+      "networkId": "com.sse.ssepd.sepd",
+      "UUID": "f034e789-d026-4c89-aba2-76e7fbfef083",
+      "txNrn": 20,
+      "longitude": -0.9844992972312662,
+      "resolved": false,
+      "loggedAt": "2026-12-24T04:34:00.000+0000",
+      "priorityCustomerCount": 3,
+      "message": "We're sorry about the power cut in the area. The power cut is affecting some properties in the area shown on the map, but not all. This is why you may notice some of your neighbours have power, but you don't. It is normal to see 1 in 3 homes affected. We are working with our engineers to fix the problem as quickly as possible, and well keep you updated here on PowerTrack.<br/><br/>We'll be sending our engineers to the area as soon as possible. When they're on their way, we'll let you know what time they'll be arriving. At this stage, we're aiming to have your power back on by.<br/><br/>The power cut has been caused by a fault on our underground network. Issues like this do happen, and our engineers are very experienced at fixing them. Often, power can be restored quickly with a simple reset or by replacing a fuse at a nearby substation. If the problem is more complicated, repairs may take a little longer but our teams will keep working until everything is safely back up and running. Well keep you updated along the way.<br/><br/>If you need more information, please send us a message on <a href=\"https://wa.me/447342028546/\">Whatsapp</a> or call us on 105 and quote reference 'UR1864'",
+      "name": "PO9 Area",
+      "affectedAreas": [
+        "PO9 5AA",
+        "PO9 5AH"
+      ],
+      "location": {
+        "coordinates": [
+          [
+            [
+              -0.985658704121983,
+              50.86812323392649
+            ],
+            [
+              -0.98258256362668,
+              50.86812323392649
+            ],
+            [
+              -0.98258256362668,
+              50.86570601758142
+            ],
+            [
+              -0.985658704121983,
+              50.86570601758142
+            ],
+            [
+              -0.985658704121983,
+              50.86812323392649
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "jobStatusCode": "R",
+      "region": "com.opengrid.geo.world.europe.gb",
+      "evChargersAffected": [
+        "c94cba2a-7d5d-44d1-9b5e-74394faf2bd6"
+      ],
+      "hvFeederNrn": 10
+    }
+  ],
   "GlobalResilienceLinksEnabled": {
     "com.sse.ssepd.sepd": false,
     "com.sse.ssepd.shepd": false

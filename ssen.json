@@ -1,6 +1,60 @@
 {
   "Faults": [
     {
+      "latitude": 50.72595822068684,
+      "primaryNrn": 7014,
+      "type": "LV",
+      "reference": "UR5522",
+      "engineerOnSiteTime": "2026-12-30T09:30:00.000+0000",
+      "lvFeederNrn": 3,
+      "affectedCustomerCount": 19,
+      "networkId": "com.sse.ssepd.sepd",
+      "UUID": "0ed8ec23-9ef1-4785-b412-68d5cb8d1530",
+      "txNrn": 400,
+      "longitude": -1.610405361126686,
+      "resolved": false,
+      "loggedAt": "2026-12-31T04:26:00.000+0000",
+      "estimatedRestoration": "2026-12-31T12:00:00.000+0000",
+      "priorityCustomerCount": 33,
+      "message": "We're sorry about the power cut in the area. The power cut is affecting some properties in the area shown on the map, but not all. This is why you may notice some of your neighbours have power, but you don't. It is normal to see 1 in 3 homes affected. We are working with our engineers to fix the problem as quickly as possible, and well keep you updated here on PowerTrack.<br/><br/>Engineers have arrived in the area. They are working hard to fix the problem and will get your power back on as quickly as possible. At this stage, we're aiming to have your power back on by 12:00 31/12/2026. If this changes, we'll let you know.<br/><br/>The power cut has been caused by a fault on our underground network. Issues like this do happen, and our engineers are very experienced at fixing them. Often, power can be restored quickly with a simple reset or by replacing a fuse at a nearby substation. If the problem is more complicated, repairs may take a little longer but our teams will keep working until everything is safely back up and running. Well keep you updated along the way.<br/><br/>If you need more information, please send us a message on <a href=\"https://wa.me/447342028546/\">Whatsapp</a> or call us on 105 and quote reference 'UR5522'",
+      "name": "SO41 Area",
+      "criticalCustomerCount": 2,
+      "affectedAreas": [
+        "SO41 0WL",
+        "SO41 0WP"
+      ],
+      "location": {
+        "coordinates": [
+          [
+            [
+              -1.611493951037149,
+              50.727176821531096
+            ],
+            [
+              -1.608557915797984,
+              50.727176821531096
+            ],
+            [
+              -1.608557915797984,
+              50.72488272388097
+            ],
+            [
+              -1.611493951037149,
+              50.72488272388097
+            ],
+            [
+              -1.611493951037149,
+              50.727176821531096
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "jobStatusCode": "I",
+      "region": "com.opengrid.geo.world.europe.gb",
+      "hvFeederNrn": 3
+    },
+    {
       "latitude": 51.48129265979737,
       "primaryNrn": 4310,
       "type": "LV",
@@ -56,64 +110,6 @@
       "jobStatusCode": "I",
       "region": "com.opengrid.geo.world.europe.gb",
       "hvFeederNrn": 4
-    },
-    {
-      "latitude": 51.42029820144844,
-      "primaryNrn": 4302,
-      "type": "LV",
-      "reference": "UR6503",
-      "engineerOnSiteTime": "2026-12-30T20:00:00.000+0000",
-      "lvFeederNrn": 2,
-      "affectedCustomerCount": 21,
-      "networkId": "com.sse.ssepd.sepd",
-      "UUID": "f2c4dd38-bc8c-4869-a5de-03eb6512d20f",
-      "txNrn": 30,
-      "longitude": -0.9447030598185521,
-      "resolved": false,
-      "loggedAt": "2026-12-30T19:44:00.000+0000",
-      "estimatedRestoration": "2026-12-31T07:00:00.000+0000",
-      "priorityCustomerCount": 14,
-      "message": "We're sorry about the power cut in the area. The power cut is affecting some properties in the area shown on the map, but not all. This is why you may notice some of your neighbours have power, but you don't. It is normal to see 1 in 3 homes affected. We are working with our engineers to fix the problem as quickly as possible, and well keep you updated here on PowerTrack.<br/><br/>Engineers have arrived in the area. They are working hard to fix the problem and will get your power back on as quickly as possible. At this stage, we're aiming to have your power back on by 07:00 31/12/2026. If this changes, we'll let you know.<br/><br/>The power cut has been caused by a fault on our underground network. Issues like this do happen, and our engineers are very experienced at fixing them. Often, power can be restored quickly with a simple reset or by replacing a fuse at a nearby substation. If the problem is more complicated, repairs may take a little longer but our teams will keep working until everything is safely back up and running. Well keep you updated along the way.<br/><br/>If you need more information, please send us a message on <a href=\"https://wa.me/447342028546/\">Whatsapp</a> or call us on 105 and quote reference 'UR6503'",
-      "name": "RG6 Area",
-      "criticalCustomerCount": 2,
-      "affectedAreas": [
-        "RG6 4AT",
-        "RG6 4AU",
-        "RG6 4AX",
-        "RG6 4AZ",
-        "RG6 4BP"
-      ],
-      "location": {
-        "coordinates": [
-          [
-            [
-              -0.948317664424894,
-              51.42256402253539
-            ],
-            [
-              -0.940732047837113,
-              51.42256402253539
-            ],
-            [
-              -0.940732047837113,
-              51.41707620506303
-            ],
-            [
-              -0.948317664424894,
-              51.41707620506303
-            ],
-            [
-              -0.948317664424894,
-              51.42256402253539
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "estimatedArrivalOnSiteTime": "2026-12-30T20:10:00.000+0000",
-      "jobStatusCode": "I",
-      "region": "com.opengrid.geo.world.europe.gb",
-      "hvFeederNrn": 1
     },
     {
       "latitude": 51.462411999615746,
@@ -228,86 +224,6 @@
       "jobStatusCode": "I",
       "region": "com.opengrid.geo.world.europe.gb",
       "hvFeederNrn": 7
-    },
-    {
-      "latitude": 50.89913118486964,
-      "primaryNrn": 6105,
-      "type": "HV",
-      "reference": "UR6611",
-      "lvFeederNrn": 0,
-      "affectedCustomerCount": 320,
-      "networkId": "com.sse.ssepd.sepd",
-      "UUID": "7c37cc70-a498-408c-8d44-c94e07927bf6",
-      "txNrn": 60,
-      "longitude": -1.5152871845572342,
-      "resolved": false,
-      "loggedAt": "2026-12-31T02:23:00.000+0000",
-      "estimatedRestoration": "2026-12-31T07:00:00.000+0000",
-      "priorityCustomerCount": 45,
-      "message": "We're sorry about the power cut in the area. The power cut is affecting 320 properties in the area shown on the map. We are working with our engineers to fix the problem as quickly as possible, and will keep you updated here on Power Track.<br/><br/>Engineers are on the way and will arrive in the area at 03:00 31/12/2026. When they get there, they'll work hard to fix the problem as quickly as possible. We'll keep you updated with any new information. At this stage, we're aiming to have your power back on by 07:00 31/12/2026.<br/><br/>The power cut has been caused by a fault on our underground network. Issues like this do happen, and our engineers are very experienced at fixing them. Often, power can be restored quickly with a simple reset or by replacing a fuse at a nearby substation. If the problem is more complicated, repairs may take a little longer but our teams will keep working until everything is safely back up and running. Well keep you updated along the way.<br/><br/>If you need more information, please send us a message on <a href=\"https://wa.me/447342028546/\">Whatsapp</a> or call us on 105 and quote reference 'UR6611'",
-      "name": "SO40 & SO43 Areas",
-      "affectedAreas": [
-        "SO40 7BG",
-        "SO40 7BJ",
-        "SO40 7BL",
-        "SO40 7BS",
-        "SO40 7BU",
-        "SO40 7BX",
-        "SO40 7BY",
-        "SO40 7BZ",
-        "SO40 7DA",
-        "SO40 7DB",
-        "SO40 7DD",
-        "SO40 7DE",
-        "SO40 7DF",
-        "SO40 7DG",
-        "SO40 7DH",
-        "SO40 7DJ",
-        "SO40 7DL",
-        "SO40 7DN",
-        "SO40 7DP",
-        "SO40 7DQ",
-        "SO40 7DR",
-        "SO40 7DS",
-        "SO40 7DT",
-        "SO40 7DU",
-        "SO40 7ED",
-        "SO40 7EE",
-        "SO40 7EF",
-        "SO40 7ER",
-        "SO43 7BT"
-      ],
-      "location": {
-        "coordinates": [
-          [
-            [
-              -1.568006631687427,
-              50.90757887631907
-            ],
-            [
-              -1.507682274336682,
-              50.90757887631907
-            ],
-            [
-              -1.507682274336682,
-              50.87269585757515
-            ],
-            [
-              -1.568006631687427,
-              50.87269585757515
-            ],
-            [
-              -1.568006631687427,
-              50.90757887631907
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "estimatedArrivalOnSiteTime": "2026-12-31T03:00:00.000+0000",
-      "jobStatusCode": "I",
-      "region": "com.opengrid.geo.world.europe.gb",
-      "hvFeederNrn": 6
     },
     {
       "latitude": 51.43329862390243,
@@ -426,6 +342,58 @@
       "jobStatusCode": "I",
       "region": "com.opengrid.geo.world.europe.gb",
       "hvFeederNrn": 3
+    },
+    {
+      "latitude": 51.53148986719661,
+      "primaryNrn": 1901,
+      "type": "LV",
+      "reference": "UR6653",
+      "lvFeederNrn": 3,
+      "affectedCustomerCount": 24,
+      "networkId": "com.sse.ssepd.sepd",
+      "UUID": "0bca9d61-5733-48fe-a9a6-55079bcc137b",
+      "txNrn": 50,
+      "longitude": -0.7271656733502889,
+      "resolved": false,
+      "loggedAt": "2026-12-31T04:32:00.000+0000",
+      "priorityCustomerCount": 33,
+      "message": "We're sorry about the power cut in the area. The power cut is affecting some properties in the area shown on the map, but not all. This is why you may notice some of your neighbours have power, but you don't. It is normal to see 1 in 3 homes affected. We are working with our engineers to fix the problem as quickly as possible, and well keep you updated here on PowerTrack.<br/><br/>We'll be sending our engineers to the area as soon as possible. When they're on their way, we'll let you know what time they'll be arriving. At this stage, we're aiming to have your power back on by.<br/><br/>The power cut has been caused by a fault on our underground network. Issues like this do happen, and our engineers are very experienced at fixing them. Often, power can be restored quickly with a simple reset or by replacing a fuse at a nearby substation. If the problem is more complicated, repairs may take a little longer but our teams will keep working until everything is safely back up and running. Well keep you updated along the way.<br/><br/>If you need more information, please send us a message on <a href=\"https://wa.me/447342028546/\">Whatsapp</a> or call us on 105 and quote reference 'UR6653'",
+      "name": "SL6 Area",
+      "criticalCustomerCount": 4,
+      "affectedAreas": [
+        "SL6 7LJ",
+        "SL6 7LQ"
+      ],
+      "location": {
+        "coordinates": [
+          [
+            [
+              -0.728979983935648,
+              51.53253631105932
+            ],
+            [
+              -0.725094959506608,
+              51.53253631105932
+            ],
+            [
+              -0.725094959506608,
+              51.53055685894641
+            ],
+            [
+              -0.728979983935648,
+              51.53055685894641
+            ],
+            [
+              -0.728979983935648,
+              51.53253631105932
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "jobStatusCode": "R",
+      "region": "com.opengrid.geo.world.europe.gb",
+      "hvFeederNrn": 20
     }
   ],
   "GlobalResilienceLinksEnabled": {
